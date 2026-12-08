@@ -1,0 +1,281 @@
+{
+  "title": "Gestione manutenzioni del verde pubblico",
+  "description": "Organizza le segnalazioni per stato, priorità e quartiere, dalla presa in carico alla chiusura.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "segnalazioni",
+      "title": "Segnalazioni",
+      "description": "Bacheca delle richieste di manutenzione con priorità e quartiere.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "8"
+        },
+        {
+          "label": "Priorità alta",
+          "value": "2"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Codice",
+        "Intervento",
+        "Quartiere",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "VG-0851",
+          "Potatura alberi",
+          "Lume",
+          "Alta",
+          "Da valutare"
+        ],
+        [
+          "VG-0852",
+          "Cura aiuola",
+          "Vela",
+          "Media",
+          "Pianificata"
+        ],
+        [
+          "VG-0853",
+          "Rimozione ramo",
+          "Nubi",
+          "Alta",
+          "In lavorazione"
+        ],
+        [
+          "VG-0854",
+          "Irrigazione prato",
+          "Lume",
+          "Bassa",
+          "In lavorazione"
+        ],
+        [
+          "VG-0855",
+          "Controllo siepe",
+          "Orma",
+          "Media",
+          "Da valutare"
+        ],
+        [
+          "VG-0856",
+          "Ripristino panchina",
+          "Vela",
+          "Bassa",
+          "Completata"
+        ],
+        [
+          "VG-0857",
+          "Potatura siepe",
+          "Nubi",
+          "Media",
+          "Pianificata"
+        ],
+        [
+          "VG-0858",
+          "Pulizia area verde",
+          "Orma",
+          "Bassa",
+          "In lavorazione"
+        ]
+      ],
+      "form": [
+        "Codice",
+        "Intervento",
+        "Quartiere",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "pianificazione",
+      "title": "Pianificazione interventi",
+      "description": "Interventi assegnati alle squadre e organizzati per quartiere.",
+      "metrics": [
+        {
+          "label": "Interventi pianificati",
+          "value": "6"
+        },
+        {
+          "label": "Squadre attive",
+          "value": "3"
+        },
+        {
+          "label": "Da assegnare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Codice",
+        "Intervento",
+        "Quartiere",
+        "Squadra",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "VG-0843",
+          "Potatura alberi",
+          "Lume",
+          "Verde 1",
+          "Pianificata"
+        ],
+        [
+          "VG-0844",
+          "Cura aiuola",
+          "Vela",
+          "Verde 2",
+          "In lavorazione"
+        ],
+        [
+          "VG-0845",
+          "Pulizia area verde",
+          "Nubi",
+          "Verde 3",
+          "Pianificata"
+        ],
+        [
+          "VG-0846",
+          "Controllo siepe",
+          "Orma",
+          "Verde 1",
+          "In lavorazione"
+        ],
+        [
+          "VG-0847",
+          "Irrigazione prato",
+          "Lume",
+          "Verde 2",
+          "Completata"
+        ],
+        [
+          "VG-0848",
+          "Rimozione ramo",
+          "Vela",
+          "Verde 3",
+          "Pianificata"
+        ],
+        [
+          "VG-0849",
+          "Potatura siepe",
+          "Nubi",
+          "Da assegnare",
+          "Da valutare"
+        ],
+        [
+          "VG-0850",
+          "Cura aiuola",
+          "Orma",
+          "Da assegnare",
+          "Da valutare"
+        ]
+      ],
+      "form": [
+        "Codice",
+        "Intervento",
+        "Quartiere",
+        "Squadra",
+        "Stato"
+      ]
+    },
+    {
+      "id": "interventi-chiusi",
+      "title": "Interventi completati",
+      "description": "Registro delle manutenzioni concluse e dell'esito sul territorio.",
+      "metrics": [
+        {
+          "label": "Completati nel periodo",
+          "value": "7"
+        },
+        {
+          "label": "In attesa di verifica",
+          "value": "2"
+        },
+        {
+          "label": "Quartieri coinvolti",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Codice",
+        "Intervento",
+        "Quartiere",
+        "Esito",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "VG-0835",
+          "Potatura alberi",
+          "Lume",
+          "Concluso",
+          "Completata"
+        ],
+        [
+          "VG-0836",
+          "Cura aiuola",
+          "Vela",
+          "Concluso",
+          "Completata"
+        ],
+        [
+          "VG-0837",
+          "Rimozione ramo",
+          "Nubi",
+          "Da verificare",
+          "Completata"
+        ],
+        [
+          "VG-0838",
+          "Irrigazione prato",
+          "Orma",
+          "Concluso",
+          "Completata"
+        ],
+        [
+          "VG-0839",
+          "Controllo siepe",
+          "Lume",
+          "Concluso",
+          "Completata"
+        ],
+        [
+          "VG-0840",
+          "Pulizia area verde",
+          "Vela",
+          "Da verificare",
+          "Completata"
+        ],
+        [
+          "VG-0841",
+          "Ripristino panchina",
+          "Nubi",
+          "Concluso",
+          "Completata"
+        ],
+        [
+          "VG-0842",
+          "Potatura siepe",
+          "Orma",
+          "Concluso",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Codice",
+        "Intervento",
+        "Quartiere",
+        "Esito",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "bacheca"
+}
